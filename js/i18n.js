@@ -20,11 +20,11 @@ const translations = {
     // About Section
     about_title: 'Sobre mí',
     about_intro: 'Soy curioso por naturaleza y aprendo construyendo: disfruto tanto cuidar el detalle de una interfaz como explorar pipelines de datos, IA o infraestructura en la nube. Me mueve entender cómo encajan las piezas de un sistema completo, y esa misma curiosidad marca el ritmo de este portafolio, como en el tocadiscos de inicio.',
-    about_formation: 'Formación',
+    about_formation: 'Trayectoria',
     education_2007: 'Colegio Santiago el Mayor',
     education_2016: 'IES Francisco Nieva',
     education_2022: 'Escuela Superior de Informática (UCLM)',
-    education_2026: 'Minsait · Prácticas',
+    education_2026: 'Anjana Data · Minsait',
 
     // Highlights
     highlights_title: 'Más de mí',
@@ -104,7 +104,7 @@ const translations = {
     skills_filter_testing: 'Testing',
     skills_filter_database: 'Bases de Datos',
     skills_filter_data: 'Data',
-    skills_filter_devops: 'DevOps & Tools',
+    skills_filter_devops: 'Cloud & DevOps',
     skills_filter_ai: 'IA Assistants',
 
     // Contact Section
@@ -112,7 +112,7 @@ const translations = {
     contact_intro: 'Chatea conmigo sobre experiencia, proyectos o colaboraciones',
     chatbot_greeting: '¡Hola! 👋',
     chatbot_intro: 'Soy el asistente de Elías. Puedo ayudarte con:',
-    chatbot_experience: 'Mi experiencia (Spring Boot, Angular, Testing)',
+    chatbot_experience: 'Mi experiencia (Anjana Data, Minsait, AWS)',
     chatbot_projects: 'Mis proyectos y GitHub',
     chatbot_collaborations: 'Colaboraciones u ofertas',
     chatbot_question: '¿En qué puedo ayudarte? 😊',
@@ -143,11 +143,11 @@ const translations = {
     // About Section
     about_title: 'About Me',
     about_intro: 'I\'m naturally curious and I learn by building: I enjoy polishing the details of an interface just as much as digging into a data pipeline, AI, or cloud infrastructure. What drives me is understanding how the pieces of a whole system fit together, and that same curiosity sets the rhythm of this portfolio, just like the turntable on the home page.',
-    about_formation: 'Education',
+    about_formation: 'Journey',
     education_2007: 'Santiago el Mayor School',
     education_2016: 'Francisco Nieva High School',
     education_2022: 'School of Computer Science (UCLM)',
-    education_2026: 'Minsait · Internship',
+    education_2026: 'Anjana Data · Minsait',
 
     // Highlights
     highlights_title: 'More About Me',
@@ -227,7 +227,7 @@ const translations = {
     skills_filter_testing: 'Testing',
     skills_filter_database: 'Databases',
     skills_filter_data: 'Data',
-    skills_filter_devops: 'DevOps & Tools',
+    skills_filter_devops: 'Cloud & DevOps',
     skills_filter_ai: 'AI Assistants',
 
     // Contact Section
@@ -235,7 +235,7 @@ const translations = {
     contact_intro: 'Chat with me about experience, projects, or collaborations',
     chatbot_greeting: 'Hello! 👋',
     chatbot_intro: 'I\'m Elías\'s assistant. I can help you with:',
-    chatbot_experience: 'My experience (Spring Boot, Angular, Testing)',
+    chatbot_experience: 'My experience (Anjana Data, Minsait, AWS)',
     chatbot_projects: 'My projects and GitHub',
     chatbot_collaborations: 'Collaborations or job offers',
     chatbot_question: 'How can I help you? 😊',
